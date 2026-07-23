@@ -1,0 +1,28 @@
+{
+  "format": "qr-contained-website-verification/v1",
+  "python": "3.10.11",
+  "opencv": "4.13.0",
+  "zxing_cpp": "3.1.0",
+  "numpy": "2.2.6",
+  "payload_bytes": 1174,
+  "baseline_exact_levels": {
+    "OpenCV": [
+      "M",
+      "H"
+    ],
+    "ZXing": [
+      "L",
+      "M",
+      "Q",
+      "H"
+    ]
+  },
+  "baseline_consensus_levels": [
+    "M",
+    "H"
+  ],
+  "browser_input_level": "M",
+  "tests": 96,
+  "exact_matches": 67,
+  "benchmark": "benchmark.csv"
+}

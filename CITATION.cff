@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these experiments, cite this repository release and the corresponding canonical article."
+title: "Jason Suhari's Reproducible Technical Blog Labs"
+type: software
+authors:
+  - family-names: "Suhari"
+    given-names: "Jason Matthew"
+version: 1.0.0
+date-released: 2026-07-23
+repository-code: "https://github.com/jasonsuhari/blog-labs"
+url: "https://blog.jasonsuhari.com"
+license: MIT
+keywords:
+  - reproducible research
+  - technical blogging
+  - Mapbox GL JS
+  - neural network robustness
+  - coding agents
+  - QR codes

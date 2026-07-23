@@ -1,0 +1,81 @@
+{
+  "visualPolicy": "No web-fetched editorial images. GPT Image 2 supplied the cover and conceptual illustrations; the live screenshot and exported JSON came from the first-party demo.",
+  "technicalSources": [
+    {
+      "url": "https://github.com/mapbox/mapbox-gl-js",
+      "role": "Official Mapbox GL JS source repository, current release context, renderer description, and license entry point."
+    },
+    {
+      "url": "https://docs.mapbox.com/map-styles/reference/standard/",
+      "role": "Official Mapbox Standard configuration reference for 3D objects, labels, themes, colors, and light presets."
+    },
+    {
+      "url": "https://docs.mapbox.com/map-styles/guides/standard-styles/",
+      "role": "Official Standard style guide, feature overview, automatic updates, and customization limitations."
+    },
+    {
+      "url": "https://docs.mapbox.com/mapbox-gl-js/guides/migrate/",
+      "role": "Official migration guide for Mapbox GL JS 3.x and the Standard style."
+    },
+    {
+      "url": "https://docs.mapbox.com/mapbox-gl-js/guides/styles/work-with-layers/",
+      "role": "Official source, layer, and Standard slot model."
+    },
+    {
+      "url": "https://docs.mapbox.com/mapbox-gl-js/example/highlight-buildings-standard/",
+      "role": "Official building featureset interaction example for Mapbox Standard."
+    },
+    {
+      "url": "https://docs.mapbox.com/mapbox-gl-js/example/rain",
+      "role": "Official setRain example and property reference."
+    },
+    {
+      "url": "https://docs.mapbox.com/mapbox-gl-js/example/snow/",
+      "role": "Official setSnow example and property reference."
+    },
+    {
+      "url": "https://docs.mapbox.com/help/troubleshooting/mapbox-gl-js-performance/",
+      "role": "Official performance model and optimization guidance for sources, layers, vertices, GeoJSON, vector tiles, and feature state."
+    },
+    {
+      "url": "https://docs.mapbox.com/help/dive-deeper/mapbox-browser-support/",
+      "role": "Official browser and WebGL requirements."
+    },
+    {
+      "url": "https://docs.mapbox.com/help/dive-deeper/access-tokens/",
+      "role": "Official distinction between public and secret tokens, scopes, and URL restrictions."
+    },
+    {
+      "url": "https://docs.mapbox.com/help/dive-deeper/how-to-use-mapbox-securely/",
+      "role": "Official Mapbox token and application security guidance."
+    },
+    {
+      "url": "https://www.mapbox.com/pricing",
+      "role": "Current Mapbox GL JS map-load pricing tiers reviewed on 2026-07-22."
+    },
+    {
+      "url": "https://docs.mapbox.com/mapbox-gl-js/guides/pricing/",
+      "role": "Official definition of a GL JS map load, unlimited interaction within a session, and the 12-hour maximum session."
+    },
+    {
+      "url": "https://github.com/maplibre/maplibre-gl-js",
+      "role": "Official MapLibre GL JS repository, BSD 3-Clause license, and renderer capabilities."
+    },
+    {
+      "url": "https://maplibre.org/projects/gl-js/",
+      "role": "Official MapLibre GL JS project overview and supported 3D capabilities."
+    }
+  ],
+  "artifact": {
+    "readme": "demo/README.md",
+    "entrypoint": "demo/index.html",
+    "application": "demo/app.js",
+    "captureRunner": "demo/capture-evidence.mjs",
+    "staticVerifier": "demo/verify-demo.mjs",
+    "reviewProtocol": "review-protocol.json",
+    "evidenceSchema": "evidence/mapbox-3d-city-evidence.schema.json",
+    "evidenceVerifier": "evidence/verify-evidence.mjs",
+    "runtimeEvidence": "evidence/mapbox-3d-city-evidence.json",
+    "runtimeScreenshot": "evidence/mapbox-3d-city-live.png"
+  }
+}

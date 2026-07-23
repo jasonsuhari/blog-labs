@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "premise_passed": true,
+  "favorite_animal": "bird",
+  "files": {
+    "animal-target-summary.csv": {
+      "sha256": "3479de8663625a72c14cc1c53193f80f68d6f9cf1b6f67e8fa841f4db5688d4d",
+      "bytes": 717
+    },
+    "candidate-search.csv": {
+      "sha256": "2318214c441ee45f988f46ade7b4f61690131eb6168f64322792ff19389500a0",
+      "bytes": 4534398
+    },
+    "per-class-accuracy.csv": {
+      "sha256": "0a85358fd89b943d7f72e38938cae493d1df025df7ac34765a25a260ec20959f",
+      "bytes": 1454
+    },
+    "prediction-collapse-evidence.png": {
+      "sha256": "94b6c043ffa58737cb2cefe2f35118ec5cae54f0dc900ad60ab18a0addfb51b4",
+      "bytes": 220306
+    },
+    "prediction-distributions.csv": {
+      "sha256": "71887103daf590c5a97a624515e2692f8b2ba6d7f15b94378592b08d1f96f52f",
+      "bytes": 1616
+    },
+    "results.json": {
+      "sha256": "748f1114622a6174a88deb966e86e74f0995382ac7073fc6f069c589b581ed71",
+      "bytes": 12956
+    },
+    "winner-predictions.csv": {
+      "sha256": "077769dc00451b741d0c6ce4586e751806b597098f12c52336257bd5690f93a9",
+      "bytes": 743997
+    }
+  }
+}

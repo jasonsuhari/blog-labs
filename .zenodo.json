@@ -1,0 +1,47 @@
+{
+  "title": "Jason Suhari's Reproducible Technical Blog Labs",
+  "description": "Versioned code, datasets, browser captures, charts, and claim boundaries supporting five long-form technical articles by Jason Matthew Suhari.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Suhari, Jason Matthew"
+    }
+  ],
+  "access_right": "open",
+  "license": "mit-license",
+  "keywords": [
+    "reproducible research",
+    "Mapbox GL JS",
+    "neural network robustness",
+    "coding agents",
+    "QR codes",
+    "technical blogging"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://blog.jasonsuhari.com/i-turned-manhattan-into-a-video-game-cutscene-with-mapbox",
+      "relation": "issupplementto",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://blog.jasonsuhari.com/i-built-a-tiny-san-francisco-so-fake-commuters-could-roast-my-billboard",
+      "relation": "issupplementto",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://blog.jasonsuhari.com/how-gridbash-got-130-github-stars-in-13-days",
+      "relation": "issupplementto",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://blog.jasonsuhari.com/i-flipped-one-bit-in-a-neural-network",
+      "relation": "issupplementto",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://blog.jasonsuhari.com/can-an-entire-website-fit-inside-one-qr-code",
+      "relation": "issupplementto",
+      "resource_type": "publication-article"
+    }
+  ]
+}

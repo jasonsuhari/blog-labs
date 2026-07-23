@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "capturedAt": "2026-07-22T19:00:18.566Z",
+  "baseUrl": "http://127.0.0.1:3000",
+  "landingTitle": "Peel by Orangeboard — AI Out-of-Home Advertising",
+  "mapBillboardLabel": "559 SF billboards",
+  "viewport": {
+    "width": 1440,
+    "height": 900,
+    "devicePixelRatio": 1
+  },
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+  "pageErrors": [],
+  "networkFailures": [],
+  "blockingNetworkFailures": []
+}

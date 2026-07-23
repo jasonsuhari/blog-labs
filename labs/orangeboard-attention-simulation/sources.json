@@ -1,0 +1,47 @@
+{
+  "visualPolicy": "No web-fetched editorial images. GPT Image 2 supplied the cover and conceptual diagrams; the landing page and map images came from the audited first-party Orangeboard app.",
+  "technicalSources": [
+    {
+      "url": "https://github.com/jasonsuhari/orangeboard",
+      "role": "Primary public source for Orangeboard and Peel code, documentation, datasets, and commit history."
+    },
+    {
+      "url": "https://github.com/jasonsuhari/orangeboard/tree/dd29e3daddaedf21d52115b35dd6e42d0b797c42",
+      "role": "Immutable repository commit audited by the article artifact."
+    },
+    {
+      "url": "https://www.comp.nus.edu.sg/news/why-an-nus-student-turned-down-internships-for-a-shot-at-y-combinator/",
+      "role": "NUS Computing's public profile for the hackathon result, solo build, origin story, and founder context."
+    },
+    {
+      "url": "https://sfplanninggis.org/gasp/",
+      "role": "San Francisco Planning General Advertising Sign Program map used as the primary permitted-billboard source."
+    },
+    {
+      "url": "https://wiki.openstreetmap.org/wiki/Overpass_API",
+      "role": "OpenStreetMap's documented query interface used to build the checked-in road geometry."
+    },
+    {
+      "url": "https://ilab.usc.edu/publications/doc/Itti_etal98pami.pdf",
+      "role": "Primary paper for the bottom-up saliency model family implemented in Orangeboard."
+    },
+    {
+      "url": "https://arxiv.org/abs/2205.06230",
+      "role": "Primary OWL-ViT paper for open-vocabulary object detection."
+    },
+    {
+      "url": "https://deck.gl/docs/api-reference/mapbox/mapbox-overlay",
+      "role": "Official deck.gl documentation for interleaved Mapbox rendering and shared depth behavior."
+    }
+  ],
+  "artifact": {
+    "readme": "experiment/README.md",
+    "auditRunner": "experiment/audit-orangeboard.mjs",
+    "auditResults": "experiment/outputs/orangeboard-audit.json",
+    "captureRunner": "experiment/capture-orangeboard.mjs",
+    "captureResults": "experiment/outputs/orangeboard-live-capture.json",
+    "verifier": "experiment/verify-artifact.mjs",
+    "landingCapture": "experiment/outputs/orangeboard-landing-live.png",
+    "mapCapture": "experiment/outputs/orangeboard-map-live.png"
+  }
+}

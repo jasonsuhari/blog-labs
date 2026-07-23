@@ -1,0 +1,5 @@
+condition,full_test_accuracy_percent,target_class,target_prediction_share_percent,stored_bytes_changed
+baseline_float32,92.60,none,10.19,0
+float32_one_bit_flip,10.03,bird,99.94,1
+float16_one_bit_flip,10.05,bird,99.92,1
+int8_one_bit_flip,92.26,cat,11.67,1

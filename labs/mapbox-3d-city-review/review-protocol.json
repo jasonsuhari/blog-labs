@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-07-22",
+  "library": {
+    "name": "Mapbox GL JS",
+    "version": "3.26.0",
+    "style": "mapbox://styles/mapbox/standard"
+  },
+  "scenes": [
+    "Lower Manhattan",
+    "Midtown Manhattan",
+    "San Francisco",
+    "Tokyo",
+    "Singapore"
+  ],
+  "reviewAxes": [
+    "initial setup and token handling",
+    "3D building and landmark coverage",
+    "camera control",
+    "lighting presets",
+    "rain and snow effects",
+    "custom GeoJSON layer placement",
+    "building interactions",
+    "browser frame timing",
+    "Mapbox Standard customization limits",
+    "licensing and service dependency",
+    "map-load pricing"
+  ],
+  "evidenceBoundary": {
+    "frameSample": "A six-second requestAnimationFrame sample during one deterministic camera move on one browser, GPU, viewport, city scene, and visual configuration.",
+    "notClaimed": [
+      "universal performance across devices",
+      "coverage quality for every city",
+      "end-to-end application performance",
+      "a controlled comparison against another map renderer"
+    ]
+  }
+}

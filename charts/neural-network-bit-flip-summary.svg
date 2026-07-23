@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">One stored bit can collapse a CIFAR-10 classifier</title>
+  <desc id="desc">Baseline float32 accuracy is 92.60 percent. One float32 bit flip reduces accuracy to 10.03 percent and makes bird 99.94 percent of predictions. One float16 bit flip reduces accuracy to 10.05 percent and makes bird 99.92 percent of predictions. One int8 bit flip leaves accuracy at 92.26 percent and makes cat 11.67 percent of predictions.</desc>
+  <rect width="1200" height="760" fill="#fffdf6"/>
+  <path d="M55 76 Q350 48 1147 70" fill="none" stroke="#111" stroke-width="6"/>
+  <text x="58" y="52" font-family="Comic Sans MS, cursive" font-size="38" font-weight="700">ONE BIT DID ALL THIS. VERY NORMAL COMPUTER.</text>
+  <text x="60" y="104" font-family="Comic Sans MS, cursive" font-size="22">CIFAR-10 ResNet-20 full test set -- 10,000 images -- exact checked results</text>
+  <line x1="160" y1="640" x2="1125" y2="648" stroke="#111" stroke-width="5"/>
+  <line x1="157" y1="175" x2="160" y2="645" stroke="#111" stroke-width="5"/>
+  <g font-family="Comic Sans MS, cursive" font-size="19" fill="#111">
+    <text x="83" y="648">0%</text>
+    <text x="70" y="531">25%</text>
+    <text x="70" y="414">50%</text>
+    <text x="70" y="297">75%</text>
+    <text x="57" y="181">100%</text>
+  </g>
+  <g stroke="#b8b8b8" stroke-width="2" stroke-dasharray="9 11">
+    <line x1="160" y1="527" x2="1125" y2="527"/>
+    <line x1="160" y1="410" x2="1125" y2="410"/>
+    <line x1="160" y1="293" x2="1125" y2="293"/>
+    <line x1="160" y1="176" x2="1125" y2="176"/>
+  </g>
+  <g font-family="Comic Sans MS, cursive" text-anchor="middle">
+    <path d="M205 638 L205 204 L310 199 L310 642 Z" fill="#28c76f" stroke="#111" stroke-width="5"/>
+    <text x="258" y="190" font-size="25" font-weight="700">92.60%</text>
+    <text x="258" y="682" font-size="20">BASELINE</text>
+    <text x="258" y="708" font-size="18">accuracy</text>
+
+    <path d="M430 641 L430 594 L535 590 L535 642 Z" fill="#ff4f64" stroke="#111" stroke-width="5"/>
+    <text x="482" y="578" font-size="25" font-weight="700">10.03%</text>
+    <path d="M438 176 L438 642" stroke="#7047eb" stroke-width="13" opacity="0.35"/>
+    <text x="482" y="151" font-size="22" font-weight="700" fill="#7047eb">BIRD 99.94%</text>
+    <text x="482" y="682" font-size="20">FLOAT32</text>
+    <text x="482" y="708" font-size="18">one exponent bit</text>
+
+    <path d="M655 641 L655 594 L760 591 L760 642 Z" fill="#ff8a38" stroke="#111" stroke-width="5"/>
+    <text x="708" y="578" font-size="25" font-weight="700">10.05%</text>
+    <path d="M663 176 L663 642" stroke="#7047eb" stroke-width="13" opacity="0.35"/>
+    <text x="708" y="151" font-size="22" font-weight="700" fill="#7047eb">BIRD 99.92%</text>
+    <text x="708" y="682" font-size="20">FLOAT16</text>
+    <text x="708" y="708" font-size="18">one exponent bit</text>
+
+    <path d="M880 638 L880 205 L985 201 L985 642 Z" fill="#48a9ff" stroke="#111" stroke-width="5"/>
+    <text x="932" y="190" font-size="25" font-weight="700">92.26%</text>
+    <text x="932" y="151" font-size="22" font-weight="700" fill="#7047eb">CAT 11.67%</text>
+    <text x="932" y="682" font-size="20">INT8</text>
+    <text x="932" y="708" font-size="18">one storage bit</text>
+  </g>
+  <text x="1118" y="742" text-anchor="end" font-family="Comic Sans MS, cursive" font-size="15">Source: blog.jasonsuhari.com/i-flipped-one-bit-in-a-neural-network</text>
+</svg>

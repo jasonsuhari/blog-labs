@@ -1,0 +1,63 @@
+{
+  "generator": "GPT Image 2 through the built-in image-generation workflow",
+  "visualPolicy": "No web-fetched editorial images. The cover and two conceptual diagrams were generated with GPT Image 2 in Jason's deliberately terrible MS Paint-with-a-mouse style; the two product images are first-party captures from the audited local Orangeboard application.",
+  "sharedStylePrompt": "Redraw the exact technical concept in the most clumsy, scribbly, and utterly pathetic way possible. Use a pure white background and make it look drawn in MS Paint with a mouse, with jagged lines, awkward spacing, bad proportions, ugly flat fills, low-quality pixel-by-pixel texture, and confused perspective. Actually, you know what, whatever, just draw it however you want.",
+  "assets": [
+    {
+      "file": "images/i-built-a-tiny-san-francisco-cover-gpt-image-2.png",
+      "role": "16:9 article cover",
+      "dimensions": [1672, 941],
+      "sha256": "3dddcf581c2e04888aef723b74f858490d5753c70d5c667af424ec347bf3df69",
+      "alt": "A deliberately terrible MS Paint drawing of a tiny San Francisco where four fake commuters angrily score an orange billboard.",
+      "caption": "Four artificial commuters review one billboard in a tiny San Francisco.",
+      "subtext": "The focus group was inexpensive because none of them exist.",
+      "credit": "Generated with GPT Image 2",
+      "finalPrompt": "Create a wide 16:9 technical blog cover on a pure white background with the exact large readable black title I Built a Tiny San Francisco So Fake Commuters Could Roast My Billboard. Draw a crooked tiny San Francisco, orange billboard, stick pedestrians, toy cars, four angry scorecard judges, and one orange peel mascot in the shared terrible MS Paint style; add no other text."
+    },
+    {
+      "file": "images/orangeboard-product-pipeline-gpt-image-2.png",
+      "role": "end-to-end product pipeline illustration",
+      "dimensions": [2073, 758],
+      "sha256": "e9a5ac3479c3d8fb67a02ebdfa15708b31c00958dad1b71a1aeb344ce70e4199",
+      "alt": "A deliberately crooked six-stage MS Paint pipeline labeled COMPANY URL, ICP BLOBS, 559 BOARDS, FAKE CITY, ATTENTION, and OUTBOUND.",
+      "caption": "Orangeboard turns a company website into a spatial campaign and outbound action.",
+      "subtext": "Eventually, the eyeball sends an email.",
+      "credit": "Generated with GPT Image 2",
+      "finalPrompt": "Draw six crooked boxes connected left to right with the exact labels COMPANY URL, ICP BLOBS, 559 BOARDS, FAKE CITY, ATTENTION, and OUTBOUND; add simple matching icons in the shared terrible MS Paint style and no other words."
+    },
+    {
+      "file": "images/three-fake-observers-gpt-image-2.png",
+      "role": "observer-model separation illustration",
+      "dimensions": [1774, 887],
+      "sha256": "29a354cdc6ff85ffffb71434a28f5ba96a52934e87062460a0fc391598a855cd",
+      "alt": "Three deliberately bad MS Paint panels labeled MAP AGENTS, 4 GAZE VIEWERS, and VISION MODEL.",
+      "caption": "Map motion, predicted gaze, and semantic interpretation remain separate systems.",
+      "subtext": "None of them can purchase the billboard.",
+      "credit": "Generated with GPT Image 2",
+      "finalPrompt": "Draw exactly three panels labeled MAP AGENTS, 4 GAZE VIEWERS, and VISION MODEL, with map pedestrians, four stopwatch eyeballs, and one confused robot in the shared terrible MS Paint style; add no other words."
+    }
+  ],
+  "evidenceVisuals": [
+    {
+      "file": "experiment/outputs/orangeboard-landing-live.png",
+      "role": "first-party landing-page capture",
+      "dimensions": [1440, 900],
+      "sha256": "db3e662f398cbc0acdc3a4ad0419bfecba5ad966407b38ea74fb070667388790",
+      "generatedByImageModel": false
+    },
+    {
+      "file": "experiment/outputs/orangeboard-map-live.png",
+      "role": "first-party 3D map capture",
+      "dimensions": [1440, 900],
+      "sha256": "b0a9e8ed56a6d0d12470247ad562d3b6f08252c9351baa50cd02b7cfeb131dd9",
+      "generatedByImageModel": false
+    }
+  ],
+  "inspection": {
+    "fullResolutionChecked": true,
+    "coverTitleExact": true,
+    "diagramLabelsChecked": true,
+    "liveCapturesChecked": true,
+    "webFetchedEditorialImages": false
+  }
+}

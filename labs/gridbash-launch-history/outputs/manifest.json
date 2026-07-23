@@ -1,0 +1,51 @@
+{
+  "format": "gridbash-launch-history/v1",
+  "generatedOn": "2026-07-20",
+  "canonicalArticle": "https://blog.jasonsuhari.com/how-gridbash-got-130-github-stars-in-13-days",
+  "sourceRepository": "https://github.com/jasonsuhari/gridbash",
+  "measurementBoundary": {
+    "repositoryCreatedAt": "2026-07-05T22:46:52Z",
+    "star130At": "2026-07-18T11:03:46Z",
+    "snapshotCollectedOn": "2026-07-20",
+    "stargazerCaveat": "GitHub exposes timestamps for current stargazers rather than an immutable star and unstar event ledger."
+  },
+  "claimsAtStar130": {
+    "stars": 130,
+    "commitsReachableFromDefaultBranch": 391,
+    "mergedPullRequests": 90,
+    "openedNonPullIssues": 145,
+    "publishedGitHubReleases": 10,
+    "gridbashWorkingDirectoryCodexThreads": 209,
+    "subagentCodexThreads": 86
+  },
+  "files": [
+    {
+      "path": "collect-public-history.mjs",
+      "sha256": "0d75603650f38711f9143b21327130ce45360a04c87485c4592f0bae317fe998"
+    },
+    {
+      "path": "verify-snapshot.mjs",
+      "sha256": "37913aba37fa33d5b004889aedffaa8d8ef02e0e4b8e4bddaf787db86c16bfa3"
+    },
+    {
+      "path": "expected-snapshot.json",
+      "sha256": "2d8e6cbad532e000c8a1a3ddab5a33e23b262335e75e6c2f1fcdae55a6b632b3"
+    },
+    {
+      "path": "owner-metrics-snapshot.json",
+      "sha256": "09bfdcf3efed6a2c7885647e778330c6bde32729acd346e012817b1af95b8438"
+    },
+    {
+      "path": "outputs/public-history.json",
+      "sha256": "5ab13ba759c518e12eef416a457bc42bc0a8dcd7311b5cb082d2107427e3ff5c"
+    },
+    {
+      "path": "outputs/star-history.csv",
+      "sha256": "ba3eccc8bb9bf1ece334f7b93941395ed3cc9c1da56b29c20577915a77ab2cfc"
+    },
+    {
+      "path": "outputs/star-history-ms-paint.svg",
+      "sha256": "f5fa35206ff22088a47f2de4a43ce971e2483106777e330c7f9d480f26eb8282"
+    }
+  ]
+}

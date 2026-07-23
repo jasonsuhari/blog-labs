@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Orangeboard signal claim boundary</title>
+  <desc id="desc">The audited Orangeboard artifact identifies five grounded signal classes, four modeled signal classes, two heuristic values, and four categories that are not established.</desc>
+  <rect width="1200" height="760" fill="#fffdf6"/>
+  <path d="M48 83 Q400 54 1149 76" fill="none" stroke="#111" stroke-width="6"/>
+  <text x="52" y="54" font-family="Comic Sans MS, cursive" font-size="38" font-weight="700">ORANGEBOARD: REAL DATA VS COMPUTER PEOPLE</text>
+  <text x="54" y="108" font-family="Comic Sans MS, cursive" font-size="21">Audited commit dd29e3d -- categories are not interchangeable -- please stop calling everything a score</text>
+  <g font-family="Comic Sans MS, cursive">
+    <rect x="72" y="165" width="245" height="405" rx="8" fill="#bdf5c8" stroke="#111" stroke-width="6" transform="rotate(-1 194 368)"/>
+    <text x="194" y="215" text-anchor="middle" font-size="32" font-weight="700">GROUNDED</text>
+    <text x="194" y="262" text-anchor="middle" font-size="72" font-weight="700">5</text>
+    <text x="96" y="315" font-size="19">• permit + coordinates</text>
+    <text x="96" y="352" font-size="19">• road geometry</text>
+    <text x="96" y="389" font-size="19">• hotspot weights</text>
+    <text x="96" y="426" font-size="19">• live Muni, if live</text>
+    <text x="96" y="463" font-size="19">• pixel saliency</text>
+    <text x="194" y="530" text-anchor="middle" font-size="17">Grounded does not mean</text>
+    <text x="194" y="552" text-anchor="middle" font-size="17">“proves conversion.”</text>
+
+    <rect x="347" y="165" width="245" height="405" rx="8" fill="#cce6ff" stroke="#111" stroke-width="6" transform="rotate(1 469 368)"/>
+    <text x="469" y="215" text-anchor="middle" font-size="32" font-weight="700">MODELED</text>
+    <text x="469" y="262" text-anchor="middle" font-size="72" font-weight="700">4</text>
+    <text x="371" y="315" font-size="19">• pedestrian paths</text>
+    <text x="371" y="352" font-size="19">• car paths</text>
+    <text x="371" y="389" font-size="19">• dwell personas</text>
+    <text x="371" y="426" font-size="19">• attention + recall</text>
+    <text x="371" y="463" font-size="19">• ICP/opportunity*</text>
+    <text x="469" y="530" text-anchor="middle" font-size="17">Useful assumptions,</text>
+    <text x="469" y="552" text-anchor="middle" font-size="17">not observed commuters.</text>
+
+    <rect x="622" y="165" width="245" height="405" rx="8" fill="#ffe49d" stroke="#111" stroke-width="6" transform="rotate(-1 744 368)"/>
+    <text x="744" y="215" text-anchor="middle" font-size="30" font-weight="700">HEURISTIC</text>
+    <text x="744" y="262" text-anchor="middle" font-size="72" font-weight="700">2</text>
+    <text x="646" y="330" font-size="19">• visibilityScore</text>
+    <text x="646" y="374" font-size="19">• dwellSeconds</text>
+    <path d="M652 410 Q744 435 837 405" fill="none" stroke="#f04f2f" stroke-width="8"/>
+    <text x="744" y="482" text-anchor="middle" font-size="18">Fit + nearby matches</text>
+    <text x="744" y="510" text-anchor="middle" font-size="18">wearing a lab coat.</text>
+
+    <rect x="897" y="165" width="245" height="405" rx="8" fill="#ffc7cc" stroke="#111" stroke-width="6" transform="rotate(1 1019 368)"/>
+    <text x="1019" y="215" text-anchor="middle" font-size="25" font-weight="700">NOT ESTABLISHED</text>
+    <text x="1019" y="262" text-anchor="middle" font-size="72" font-weight="700">4</text>
+    <text x="921" y="315" font-size="18">• real impressions</text>
+    <text x="921" y="352" font-size="18">• human eye tracking</text>
+    <text x="921" y="389" font-size="18">• conversion lift</text>
+    <text x="921" y="426" font-size="18">• ROAS</text>
+    <text x="921" y="463" font-size="18">• seller facts*</text>
+    <text x="1019" y="530" text-anchor="middle" font-size="18" font-weight="700">DO NOT CLAIM THESE.</text>
+  </g>
+  <path d="M69 624 Q597 601 1138 628" fill="none" stroke="#111" stroke-width="5"/>
+  <text x="72" y="657" font-family="Comic Sans MS, cursive" font-size="18">* ICP/opportunity is one modeled category. Seller facts means availability, dimensions, pricing,</text>
+  <text x="72" y="682" font-family="Comic Sans MS, cursive" font-size="18">or ownership where seller data is absent.</text>
+  <text x="1127" y="718" text-anchor="end" font-family="Comic Sans MS, cursive" font-size="16">Source: blog.jasonsuhari.com/i-built-a-tiny-san-francisco-so-fake-commuters-could-roast-my-billboard</text>
+</svg>

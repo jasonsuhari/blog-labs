@@ -1,0 +1,16 @@
+{
+  "format": "qr-contained-website-browser-verification/v1",
+  "chromium": "145.0.7632.6",
+  "node": "v24.12.0",
+  "offline": true,
+  "payload_sha256": "998286d2716dfc6c399ab56c0515ec2fdb12fa353daa34d1b6410d8fb142a2a2",
+  "protocol": "data:",
+  "title": "QR Habitat",
+  "heading": "This website lives in a QR code.",
+  "counter_before": "0",
+  "counter_after_two_clicks": "2",
+  "resource_entries": 0,
+  "http_requests": [],
+  "body_background_after_two_clicks": "rgb(255, 187, 221)",
+  "passed": true
+}

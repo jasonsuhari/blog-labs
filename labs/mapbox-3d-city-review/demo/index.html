@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A reproducible Mapbox GL JS 3.26 demo for cinematic 3D cities, lighting, weather, data layers, interactions, and browser performance evidence."
+    />
+    <title>Mapbox 3D City Review Lab</title>
+    <link
+      href="https://api.mapbox.com/mapbox-gl-js/v3.26.0/mapbox-gl.css"
+      rel="stylesheet"
+    />
+    <link href="./styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <div id="map" aria-label="Interactive Mapbox 3D city"></div>
+
+      <header class="masthead glass-panel">
+        <div>
+          <p class="eyebrow">MAPBOX GL JS 3.26 REVIEW LAB</p>
+          <h1>City cutscene machine</h1>
+        </div>
+        <p id="status" class="status" aria-live="polite">Waiting for a public token.</p>
+      </header>
+
+      <section class="controls glass-panel" aria-label="Map controls">
+        <div class="control-group">
+          <label for="city">City</label>
+          <select id="city" disabled>
+            <option value="lower-manhattan">Lower Manhattan</option>
+            <option value="midtown">Midtown Manhattan</option>
+            <option value="san-francisco">San Francisco</option>
+            <option value="tokyo">Tokyo</option>
+            <option value="singapore">Singapore</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="light">Lighting</label>
+          <select id="light" disabled>
+            <option value="dawn">Dawn</option>
+            <option value="day">Day</option>
+            <option value="dusk">Dusk</option>
+            <option value="night" selected>Night</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="weather">Weather</label>
+          <select id="weather" disabled>
+            <option value="clear">Clear</option>
+            <option value="rain">Rain</option>
+            <option value="snow">Snow</option>
+          </select>
+        </div>
+
+        <fieldset class="toggles">
+          <legend>Scene</legend>
+          <label><input id="objects" type="checkbox" checked disabled /> 3D objects</label>
+          <label><input id="facades" type="checkbox" checked disabled /> Facades</label>
+          <label><input id="labels" type="checkbox" disabled /> Labels</label>
+          <label><input id="route" type="checkbox" checked disabled /> Neon route</label>
+        </fieldset>
+
+        <div class="button-row">
+          <button id="cinematic" type="button" disabled>Run cutscene</button>
+          <button id="benchmark" type="button" disabled>Measure 6 seconds</button>
+          <button id="export" type="button" disabled>Export evidence</button>
+        </div>
+      </section>
+
+      <aside class="evidence glass-panel" aria-label="Performance evidence">
+        <p class="eyebrow">ACTUAL BROWSER</p>
+        <dl>
+          <div><dt>Library</dt><dd id="metric-version">--</dd></div>
+          <div><dt>First idle</dt><dd id="metric-idle">--</dd></div>
+          <div><dt>Average FPS</dt><dd id="metric-fps">not measured</dd></div>
+          <div><dt>P95 frame</dt><dd id="metric-p95">not measured</dd></div>
+          <div><dt>WebGL</dt><dd id="metric-webgl">--</dd></div>
+        </dl>
+        <p id="building-readout" class="building-readout">
+          Click a regular building to inspect the Standard style featureset.
+        </p>
+      </aside>
+    </main>
+
+    <dialog id="token-dialog" class="token-dialog" open>
+      <form id="token-form" method="dialog">
+        <p class="eyebrow">ONE BORING REQUIREMENT</p>
+        <h2>Mapbox needs a public token</h2>
+        <p>
+          Paste a <code>pk.</code> token. It stays in this page's memory; the demo does not
+          save it, export it, or place it in the URL.
+        </p>
+        <label for="token">Public access token</label>
+        <input
+          id="token"
+          name="token"
+          type="password"
+          inputmode="text"
+          autocomplete="off"
+          placeholder="pk.ey..."
+          required
+        />
+        <p id="token-error" class="token-error" aria-live="polite"></p>
+        <button type="submit">Build the tiny expensive city</button>
+        <a href="https://console.mapbox.com/account/access-tokens/" target="_blank" rel="noreferrer">
+          Open Mapbox tokens
+        </a>
+      </form>
+    </dialog>
+
+    <script src="https://api.mapbox.com/mapbox-gl-js/v3.26.0/mapbox-gl.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

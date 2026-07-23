@@ -1,0 +1,16 @@
+category,signal,qualification
+grounded,billboard coordinates and permit metadata,Grounded in the audited data
+grounded,OpenStreetMap road geometry,Grounded in the audited data
+grounded,checked-in pedestrian hotspot weights,Grounded in the audited data
+grounded,live Muni positions,Grounded only when the public feed responds
+grounded,pixel-derived saliency and gaze-region overlap,Computed from pixels rather than measured human gaze
+modeled,individual pedestrian and car paths,Probabilistic simulation
+modeled,dwell budgets for four viewer personas,Synthetic assumption
+modeled,"attention, recall, and shareability scores",Model output
+modeled,ICP match and opportunity scores,Model output
+heuristic,billboard visibilityScore,Derived from opportunity fit and nearby-match count
+heuristic,dwellSeconds,Derived from visibilityScore and nearby-match count
+not_established,real audience impressions,Do not claim
+not_established,human eye-tracking accuracy,Do not claim
+not_established,conversion lift or return on ad spend,Do not claim
+not_established,"current billboard availability, dimensions, pricing, or ownership",Requires seller data

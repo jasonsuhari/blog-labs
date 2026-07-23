@@ -1,0 +1,163 @@
+{
+  "methodology": {
+    "collectedAt": "2026-07-20T22:19:12.388Z",
+    "milestone": 130,
+    "note": "GitHub exposes timestamps for current stargazers, not an immutable star event ledger. The milestone is reconstructed from the ordered current-stargazer list at collection time.",
+    "publicOnly": true
+  },
+  "repository": {
+    "fullName": "jasonsuhari/gridbash",
+    "url": "https://github.com/jasonsuhari/gridbash",
+    "createdAt": "2026-07-05T22:46:52Z",
+    "defaultBranch": "main",
+    "currentStarsAtCollection": 139,
+    "currentForksAtCollection": 5,
+    "language": "Rust"
+  },
+  "milestone": {
+    "firstStarAt": "2026-07-08T01:30:09Z",
+    "star100At": "2026-07-15T22:14:14Z",
+    "star130At": "2026-07-18T11:03:46Z",
+    "repositoryToFirstStar": {
+      "days": 2,
+      "hours": 2,
+      "minutes": 43,
+      "seconds": 17
+    },
+    "repositoryToStar100": {
+      "days": 9,
+      "hours": 23,
+      "minutes": 27,
+      "seconds": 22
+    },
+    "repositoryToStar130": {
+      "days": 12,
+      "hours": 12,
+      "minutes": 16,
+      "seconds": 54
+    },
+    "firstStarToStar130": {
+      "days": 10,
+      "hours": 9,
+      "minutes": 33,
+      "seconds": 37
+    }
+  },
+  "stateAtStar130": {
+    "commitsReachableFromDefaultBranch": 391,
+    "mergedPullRequests": 90,
+    "openedNonPullIssues": 145,
+    "publishedGitHubReleases": 10,
+    "npmDownloadsThroughMilestoneDay": 350,
+    "npmCaution": "npm download counts include installs by CI, release checks, mirrors, and other automation; they are not a user count."
+  },
+  "starsByUtcDayThrough130": [
+    {
+      "date": "2026-07-08",
+      "starsOnDay": 12,
+      "cumulative": 12
+    },
+    {
+      "date": "2026-07-09",
+      "starsOnDay": 7,
+      "cumulative": 19
+    },
+    {
+      "date": "2026-07-10",
+      "starsOnDay": 7,
+      "cumulative": 26
+    },
+    {
+      "date": "2026-07-11",
+      "starsOnDay": 9,
+      "cumulative": 35
+    },
+    {
+      "date": "2026-07-12",
+      "starsOnDay": 5,
+      "cumulative": 40
+    },
+    {
+      "date": "2026-07-13",
+      "starsOnDay": 13,
+      "cumulative": 53
+    },
+    {
+      "date": "2026-07-14",
+      "starsOnDay": 17,
+      "cumulative": 70
+    },
+    {
+      "date": "2026-07-15",
+      "starsOnDay": 31,
+      "cumulative": 101
+    },
+    {
+      "date": "2026-07-16",
+      "starsOnDay": 18,
+      "cumulative": 119
+    },
+    {
+      "date": "2026-07-17",
+      "starsOnDay": 7,
+      "cumulative": 126
+    },
+    {
+      "date": "2026-07-18",
+      "starsOnDay": 4,
+      "cumulative": 130
+    }
+  ],
+  "releasesThrough130": [
+    {
+      "tag": "v0.1.5",
+      "publishedAt": "2026-07-07T20:50:25Z",
+      "prerelease": false
+    },
+    {
+      "tag": "v0.1.6",
+      "publishedAt": "2026-07-09T04:42:54Z",
+      "prerelease": false
+    },
+    {
+      "tag": "v0.2.0-nightly.20260713.11.g82685c02fec8",
+      "publishedAt": "2026-07-13T22:34:19Z",
+      "prerelease": true
+    },
+    {
+      "tag": "v0.2.0-macos.1",
+      "publishedAt": "2026-07-13T22:41:54Z",
+      "prerelease": false
+    },
+    {
+      "tag": "v0.2.0",
+      "publishedAt": "2026-07-14T00:36:57Z",
+      "prerelease": false
+    },
+    {
+      "tag": "v0.3.0-nightly.20260714.15.g5f3e9013482c",
+      "publishedAt": "2026-07-14T10:20:30Z",
+      "prerelease": true
+    },
+    {
+      "tag": "v0.3.0-nightly.20260715.17.g5f3e9013482c",
+      "publishedAt": "2026-07-15T10:27:39Z",
+      "prerelease": true
+    },
+    {
+      "tag": "v0.3.0-nightly.20260716.18.g81f4ab77ab6a",
+      "publishedAt": "2026-07-16T10:29:00Z",
+      "prerelease": true
+    },
+    {
+      "tag": "v0.3.0-nightly.20260717.19.gcce8a7bbcfdc",
+      "publishedAt": "2026-07-17T10:19:31Z",
+      "prerelease": true
+    },
+    {
+      "tag": "v0.3.0-nightly.20260718.20.gcce8a7bbcfdc",
+      "publishedAt": "2026-07-18T09:53:35Z",
+      "prerelease": true
+    }
+  ]
+}

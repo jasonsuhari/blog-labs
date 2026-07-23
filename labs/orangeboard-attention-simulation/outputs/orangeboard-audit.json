@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "auditedAt": "2026-07-22T18:55:51.036Z",
+  "repository": {
+    "remote": "https://github.com/jasonsuhari/orangeboard.git",
+    "branch": "feat/peel-landing-page",
+    "commit": "dd29e3daddaedf21d52115b35dd6e42d0b797c42",
+    "commitCount": 28,
+    "workingTreeClean": true
+  },
+  "hackathonWindow": {
+    "firstCommit": {
+      "commit": "955164b25c8769c5bb883f49c62e969d88a0164f",
+      "authoredAt": "2026-06-27T18:40:35-07:00",
+      "subject": "Initial commit"
+    },
+    "deploymentCommit": {
+      "commit": "68ee8ba3419062475936b380bcf086017149d78d",
+      "authoredAt": "2026-06-28T14:32:24-07:00",
+      "subject": "feat: finalize orangeboard deployment"
+    },
+    "elapsedMilliseconds": 71509000,
+    "elapsedHours": 19.86
+  },
+  "groundedData": {
+    "permittedBillboards": 559,
+    "roadSegments": 52377,
+    "vehicleRoadSegments": 13090,
+    "pedestrianRoadSegments": 39287,
+    "pedestrianHotspots": 20,
+    "enrichedBillboardRecords": 462,
+    "businessAssociations": 1385,
+    "uniqueBusinessNames": 782,
+    "hashes": {
+      "roadsSha256": "a7daf70d0aec80efb514410be11d9b62b564db03411bfb730fffe1af2e10719c",
+      "billboardsSha256": "6b8b77df1b707605cdfc776da4f6d7b65dc25f48031d2ac260565d7772df15fa",
+      "pedestrianWeightsSha256": "589bc809f5013affd300ad6d57f6bdee6c563783f085162ea1d524c664e5767a",
+      "businessAssociationsSha256": "701697398dceeca375b311517afe869dcb7419261fe7aa4f0af5b4e25faf718f"
+    }
+  },
+  "runtimeModel": {
+    "baselinePedestrians": 150,
+    "baselineCars": 80,
+    "syntheticBusRoutes": 8,
+    "syntheticBusFallbackCount": 16,
+    "fixationMilliseconds": 230,
+    "syntheticViewerDwellMilliseconds": [
+      600,
+      1100,
+      2200,
+      4200
+    ],
+    "attentionViewerCount": 4,
+    "owlCandidateTopK": 12,
+    "owlBlankContentFloor": 0.15,
+    "owlContentWeight": 0.85
+  },
+  "implementation": {
+    "appTypeScriptFiles": 103,
+    "appTypeScriptLines": 21557,
+    "apiRouteCount": 17,
+    "fallbackEvidence": {
+      "heuristicCreative": true,
+      "publicTransitFallback": true,
+      "confidencePlusSaliencyDetection": true,
+      "independentGazeOverlap": true
+    }
+  },
+  "claimBoundary": {
+    "grounded": [
+      "billboard coordinates and permit metadata",
+      "OpenStreetMap road geometry",
+      "checked-in pedestrian hotspot weights",
+      "live Muni positions when the public feed responds",
+      "pixel-derived saliency and gaze-region overlap"
+    ],
+    "modeled": [
+      "individual pedestrian and car paths",
+      "dwell budgets for four viewer personas",
+      "attention, recall, and shareability scores",
+      "ICP match and opportunity scores"
+    ],
+    "heuristicInCurrentOpportunityRoute": [
+      "billboard visibilityScore is derived from opportunity fit and nearby-match count",
+      "dwellSeconds is derived from visibilityScore and nearby-match count"
+    ],
+    "notEstablished": [
+      "real audience impressions",
+      "human eye-tracking accuracy",
+      "conversion lift or return on ad spend",
+      "current billboard availability, dimensions, pricing, or ownership where seller data is absent"
+    ]
+  }
+}

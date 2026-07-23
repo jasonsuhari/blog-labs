@@ -1,0 +1,52 @@
+{
+  "generator": "GPT Image 2 through the built-in image-generation workflow",
+  "visualPolicy": "No web-fetched editorial images. All three editorial assets were generated with GPT Image 2 in Jason's deliberately terrible MS Paint-with-a-mouse style; the Mapbox scene is a first-party browser capture from the reproducible review lab.",
+  "sharedStylePrompt": "Redraw the exact technical concept in the most clumsy, scribbly, and utterly pathetic way possible. Use a white background, and make it look like it was drawn in MS Paint with a mouse. It should be vaguely similar but also not really, kind of matching but awkward and off in a confusing way, with that low-quality pixel-by-pixel feel that emphasizes how ridiculously bad it is. Actually, you know what, whatever, just draw it however you want.",
+  "assets": [
+    {
+      "file": "images/i-turned-manhattan-into-a-video-game-cutscene-with-mapbox-thumbnail-gpt-image-2.png",
+      "role": "16:9 article cover",
+      "dimensions": [1672, 941],
+      "sha256": "eea22d795fb8bba20758539e2780bdf1010347181090cfc83f5e79c275fcf79d",
+      "alt": "A deliberately bad MS Paint drawing of Manhattan as a neon video game map, with tall purple buildings, a camera, a route, and a suspicious lighting switch.",
+      "caption": "The city has been given a 73-degree camera pitch and immediately started acting important.",
+      "subtext": "New York, now with one additional GPU problem.",
+      "credit": "Generated with GPT Image 2"
+    },
+    {
+      "file": "images/mapbox-vector-tiles-to-webgl-gpt-image-2.png",
+      "role": "renderer pipeline illustration",
+      "dimensions": [1983, 793],
+      "sha256": "ca62b4371757462861a2fec7302b6c1d3db2f74c9562b1bc184784eaeaafde3c",
+      "alt": "A deliberately rough MS Paint diagram with four boxes labeled VECTOR TILES, STYLE + LAYERS, WEBGL GPU, and CANVAS.",
+      "caption": "Vector data and style rules become a GPU-rendered canvas.",
+      "subtext": "Geography enters one end; your laptop fan provides peer review.",
+      "credit": "Generated with GPT Image 2"
+    },
+    {
+      "file": "images/mapbox-standard-vending-machine-gpt-image-2.png",
+      "role": "Mapbox Standard tradeoff illustration",
+      "dimensions": [1672, 941],
+      "sha256": "4b7c3dab9d4ad654d4d21bf680399662709cefa5862e0e3279e0a3c16b870653",
+      "alt": "A deliberately bad MS Paint vending machine labeled MAPBOX STANDARD that dispenses a 3D city after receiving a TOKEN card, with locked customization knobs and a MAP LOAD counter.",
+      "caption": "Standard dispenses an excellent city through a deliberately bounded interface.",
+      "subtext": "Please select one of the approved forms of purple.",
+      "credit": "Generated with GPT Image 2"
+    }
+  ],
+  "evidenceVisual": {
+    "file": "evidence/mapbox-3d-city-live.png",
+    "role": "First-party screenshot of the running review lab",
+    "dimensions": [1440, 900],
+    "sha256": "1d52cff6524b263aa45b838dcd5d920044b51d5a5a8dbcce382646fa2985b817",
+    "status": "Captured from Mapbox GL JS 3.26.0 on 2026-07-22",
+    "source": "demo/capture-evidence.mjs",
+    "generatedByImageModel": false
+  },
+  "inspection": {
+    "fullResolutionChecked": true,
+    "coverTitleExact": true,
+    "diagramLabelsChecked": true,
+    "webFetchedEditorialImages": false
+  }
+}

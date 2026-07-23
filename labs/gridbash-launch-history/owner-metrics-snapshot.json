@@ -1,0 +1,31 @@
+{
+  "collectedOn": "2026-07-20",
+  "scope": "Aggregate owner-visible metrics and redacted local session metadata; no prompts, credentials, user paths, or private conversation text are included.",
+  "githubTrafficWindow": {
+    "start": "2026-07-06",
+    "end": "2026-07-19",
+    "views": 412,
+    "uniqueViewers": 100,
+    "clones": 3336,
+    "uniqueCloners": 418,
+    "topReferrers": [
+      { "referrer": "github.com", "views": 60, "uniques": 19 },
+      { "referrer": "t.co", "views": 30, "uniques": 21 },
+      { "referrer": "linkedin.com", "views": 22, "uniques": 17 },
+      { "referrer": "com.linkedin.android", "views": 12, "uniques": 5 }
+    ],
+    "caution": "GitHub traffic covers a rolling window, clone counts include automation, and aggregate referrers do not identify which specific post produced a star."
+  },
+  "codexSessionsThroughStar130": {
+    "totalWithGridBashWorkingDirectory": 209,
+    "threadSourceUser": 123,
+    "threadSourceSubagent": 86,
+    "originatingConversationOutsideGridBashWorkingDirectory": 1,
+    "caution": "A thread is an archived Codex session, not an independent human request, feature, or unit of work. Subagents and retries can multiply session counts."
+  },
+  "contributorsAtCollection": {
+    "humanCommitContributorsOtherThanJason": 0,
+    "otherListedContributor": "github-actions[bot]",
+    "caution": "This is the GitHub contributors endpoint at collection time, not a statement about testers, issue participants, or every form of contribution."
+  }
+}
